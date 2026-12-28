@@ -1,0 +1,2 @@
+start_hour,end_hour,duration_observations,max_flags_in_observation,parameters_flagged
+8,10,3,3,heart_rate:high;respiratory_rate:high;spo2:low

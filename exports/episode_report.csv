@@ -1,0 +1,5 @@
+parameter,direction,start_hour,end_hour,duration_observations,min_value,max_value
+heart_rate,high,8,10,3,128.0,128.0
+respiratory_rate,high,8,10,3,32.0,32.0
+spo2,low,8,10,3,90.0,90.0
+systolic_bp,low,18,19,2,86.0,86.0

@@ -1,0 +1,11 @@
+ICU INSIGHT — EDUCATIONAL SUMMARY
+Synthetic data only; not for clinical decision-making.
+
+observation_count: 24
+single_parameter_episode_count: 4
+multivariable_episode_count: 1
+total_intake_ml: 1680.0
+total_urine_ml: 1260.0
+net_fluid_balance_ml: 420.0
+mean_heart_rate: 92.6
+mean_spo2: 95.7
